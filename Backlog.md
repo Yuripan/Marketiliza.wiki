@@ -1,4 +1,3 @@
-## Backlog:
 * ### Sprint 1:
 Fazer o **modelo canvas de negócios** - Vinicius
 
