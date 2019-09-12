@@ -1,6 +1,6 @@
 ### Sprint 1:
-* Fazer o **modelo canvas de negócios** - Vinicius
+* Fazer o **modelo canvas de negócios** - _Vinicius_
 
-* Fazer o **diagrama de casos de uso** - Yuri
+* Fazer o **diagrama de casos de uso** - _Yuri_
 
-* Documentar os **casos de uso** - Yuri, Julia e Yanne
+* Documentar os **casos de uso** - _Yuri, Julia e Yanne_
