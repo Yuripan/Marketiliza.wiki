@@ -13,7 +13,12 @@
 ### Sprint 3:
 * Terminar o **front-end do site** - *
 
-### Sprint 4-5:
+### Sprint 4:
+* Fazer o **diagrama ER** - _Julia e Vinicius_
+
+* Fazer o **diagrama de classes** - _Julia e Yanne_
+
+### Sprint 5:
 * Fazer o **diagrama ER** - _Julia e Vinicius_
 
 * Fazer o **diagrama de classes** - _Julia e Yanne_
